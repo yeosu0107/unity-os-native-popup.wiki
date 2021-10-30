@@ -1,4 +1,4 @@
-## Initialize
+## Declaration
 
 public void Initialize(bool isDontDestoryOnLoad = false);
 
