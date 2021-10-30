@@ -1,12 +1,12 @@
 Welcome to the UnityOSNativePopup wiki!<br/>
 UnityOSNativePopup is a unitypackage that helps you use os popup on Unity quickly and easily.
 
-### Feature
+## Feature
 * Show Toast Message
 * (only Android) Show Dialog
 * (only iOS) Show Alert
 
-### Support Platform
+## Support Platform
 * Android
 * iOS
 > Warning log is returned when used in the Unity editor.
