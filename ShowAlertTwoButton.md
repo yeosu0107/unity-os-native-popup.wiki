@@ -16,7 +16,10 @@ public delegate void **ButtonCallback**(string **response**);
 ### Description
 Show Two Button Popup.<br/>
 This is a function that has added a cancel button to ShowAlertOneButton.<br/>
-By using this function, you can set the `title`, `message`, `ok label`, `cancel label`, `ok callback function`, and `cancel callback function` of the popup.<br/>
+By using this function, you can set the `title`, `message`, `ok label`, `cancel label`, `ok callback function`, and `cancel callback function` of the popup.
+
+In the Android, use the Dialog.<br/>
+In the iOS, use the Alert.
 
 ### Example
 ```
