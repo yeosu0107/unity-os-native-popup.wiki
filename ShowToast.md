@@ -1,8 +1,8 @@
-### Declaration
+## Declaration
 
 public void **ShowToast**(string **message**, double **duration**);
 
-### Parameters
+## Parameters
 |Value|Type|Description|
 |---|---|---|
 |`message`|string|toast message|
@@ -10,12 +10,12 @@ public void **ShowToast**(string **message**, double **duration**);
 > On iOS, you can specify a duration.<br/>
 On Android, it is fixed to a specific time. (0 is 2 sec, not 0 is 3.5 sec)
 
-### Description
+## Description
 Show toast message.<br/>
 In the Android, use the native toast function.<br/>
 In the iOS, use UILabel to display message such as Android toast.
 
-### Example
+## Example
 ```
 double duration = 2;
 NativeMessage.GetInstance()?.ShowToast("toast text", duration);
