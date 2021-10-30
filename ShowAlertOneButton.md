@@ -1,9 +1,9 @@
-### Declaration
+## Declaration
 
 public void **ShowAlertOneButton**(string **title**, string **message**, string **okStr**, ButtonCallback **callback** = null);<br/>
 public delegate void **ButtonCallback**(string **response**);
 
-### Parameters
+## Parameters
 |Value|Type|Description|Default|
 |---|---|---|---|
 |`title`|string|popup title|-|
@@ -11,14 +11,14 @@ public delegate void **ButtonCallback**(string **response**);
 |`okStr`|string|ok button label|-|
 |`callback `|ButtonCallback| When the ok button is pressed, the callback function is called |null|
 
-### Description
+## Description
 Show One Button Popup.<br/>
 By using this function, you can set the `title`, `message`, `ok label`, and `ok callback function` of the popup.<br/>
 
 In the Android, use the Dialog.<br/>
 In the iOS, use the Alert.
 
-### Example
+## Example
 ```
 using NativePopup;
 
