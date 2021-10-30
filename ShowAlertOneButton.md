@@ -15,6 +15,9 @@ public delegate void **ButtonCallback**(string **response**);
 Show One Button Popup.<br/>
 By using this function, you can set the `title`, `message`, `ok label`, and `ok callback function` of the popup.<br/>
 
+In the Android, use the Dialog.<br/>
+In the iOS, use the Alert.
+
 ### Example
 ```
 using NativePopup;
