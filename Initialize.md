@@ -11,7 +11,7 @@ public void Initialize(bool isDontDestoryOnLoad = false);
 ### Description
 To use UnityOSNativePopup, you must initialize NativeMessage object.<br/>
 In this function, you can set `DontDestoryOnLoad` on the NativeMessage object.<br/>
-And Initialize the object for each platform (Android and iOS)
+And Initialize the object for each platform. (Android and iOS)
 
 ### Example
 ```
