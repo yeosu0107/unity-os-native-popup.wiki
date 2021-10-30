@@ -1,7 +1,7 @@
 ### Declaration
 
-public void ShowAlertTwoButton(string title, string message, string okStr, string cancelStr, ButtonCallback okCallback = null, ButtonCallback cancelCallback = null);<br/>
-public delegate void ButtonCallback(string response);
+public void **ShowAlertTwoButton**(string **title**, string **message**, string **okStr**, string **cancelStr**, ButtonCallback **okCallback** = null, ButtonCallback **cancelCallback** = null);<br/>
+public delegate void **ButtonCallback**(string **response**);
 
 ### Parameters
 |Value|Type|Description|Default|
