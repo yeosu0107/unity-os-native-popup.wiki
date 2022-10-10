@@ -1,4 +1,4 @@
-Welcome to the UnityOSNativePopup wiki!<br/>
+Welcome to the unity-os-native-popup wiki!<br/>
 UnityOSNativePopup is a unitypackage that helps you use os popup on Unity quickly and easily.
 
 ## Feature
